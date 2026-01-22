@@ -58,6 +58,7 @@ async search(query: string) {
   // 3. Return augmented context to the LLM
   return results.map(r => `[Source: ${r.source}]\n${r.text}`).join('\n\n')
 }
+```
 
 ### 3. Tech Stack
 *   **Runtime:** Electron (Electron-Vite)
